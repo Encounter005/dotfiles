@@ -340,6 +340,10 @@
    ob-mermaid-cli-path "/usr/bin/mmdc"
    org-directory "~/org/"
    org-noter-notes-search-path '("~/org/notes/")
+   org-noter-highlight-selected-text t
+   ;; latex
+   org-highlight-latex-and-related '(native latex entities)
+   org-format-latex-options '(:foreground default :background default :scale 1.8 :html-foreground "Black" :html-background "Transparent" :html-scale 1.0 :matchers ("begin" "$1" "$" "$$" "\\(" "\\["))
    org-roam-directory '"~/org/roam/"
    org-roam-db-location '"~/org/roam/org-roam.db"
    org-roam-dailies-directory '"daily/"
@@ -593,7 +597,7 @@
 
 ;; golden-ratio
 (require' golden-ratio)
-(golden-ratio-mode 1)
+;; (golden-ratio-mode 1)
 
 ;; Whenever you reconfigure a package, make sure to wrap your config in an
 ;; `after!' block, otherwise Doom's defaults may override your settings. E.g.
