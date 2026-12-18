@@ -12,7 +12,7 @@ wrap = "yes"
 
 [opener]
 pdfreader = [
-  {  run = "zathura %s", block = true  }
+  {  run = "zathura %s", orphan = true }
 ]
 
 docx = [
@@ -20,7 +20,11 @@ docx = [
 ]
 
 edit = [
-	{ run = "emacs %s", block = true},
+	{ run = "nvim %s", block = true},
+]
+
+drawio = [
+	{ run = "drawio %s",orphan = true},
 ]
 
 play = [
@@ -36,7 +40,7 @@ image = [
 ]
 
 extract = [
-	{ run = "ouch -d -y %s", desc = "Extract here with ouch", for = "unix" },
+	{ run = "ouch -y decompress %s", desc = "Extract here with ouch", for = "unix" },
 ]
 
 [open]
@@ -45,6 +49,7 @@ prepend_rules = [
 	{ mime = "video/*", use = "play" },
 # 	# Multiple openers for a single rule
 	{ url = "*.html", use = [ "browser", "text" ] },
+	{ url = "*.drawio", use = ["drawio"] },
   { url = "*.json", use = ["edit"]   },
   { url = "*.lua", use = ["edit"]   },
   { url = "*.db", use = ["edit"]   },
