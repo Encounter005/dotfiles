@@ -1,0 +1,13 @@
+# -*- mode: snippet -*-
+# name: main function
+# uuid: 
+# key: maindef
+# condition: t
+# --
+
+def main():
+    pass
+$0
+
+if __name__ == '__main__':
+   main()
