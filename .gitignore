@@ -29,3 +29,7 @@ yazi/plugins
 nvim/lazy-lock.json
 btop/btop.log
 /cava/shaders/*.frag
+/alacritty/themes/noctalia.toml
+/alacritty/dank-theme.toml
+/doom/themes/dank-emacs-theme.el
+/hypr/dms
