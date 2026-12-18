@@ -61,7 +61,6 @@
   :recipe (:host github :repo "0xekez/htmlz-mode"
            :files ("*.el")
            :build (:not compile)))
-(package! codeium :recipe (:host github :repo "Exafunction/codeium.el"))
 (package! rime
   :recipe (:host github :repo "DogLooksGood/emacs-rime" :files ("*.el" "Makefile" "lib.c"))
   )
@@ -112,9 +111,6 @@
   :recipe (:host github :repo "jdtsmith/org-modern-indent" :files ("*.el"))
   )
 
-(package! emacs-webkit
-  :recipe (:host github :repo "akirakyle/emacs-webkit" :files (:defaults "*.js" "*.css" "*.so" "Makefile" "*.h") :pre-build("make"))
-  )
 
 (package! aanila-theme
   :recipe (:host github :repo "santoshs/aanila" :files ("*.el"))

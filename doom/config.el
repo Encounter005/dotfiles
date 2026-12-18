@@ -266,15 +266,19 @@
 
 
 ;; 设置国内源
-(setq package-archives '(("gnu"    . "https://mirrors.tuna.tsinghua.edu.cn/elpa/gnu/")
-                         ("nongnu" . "https://mirrors.tuna.tsinghua.edu.cn/elpa/nongnu/")
-                         ("melpa"  . "https://mirrors.tuna.tsinghua.edu.cn/elpa/melpa/")))
+;; (setq package-archives '(("gnu"    . "https://mirrors.tuna.tsinghua.edu.cn/elpa/gnu/")
+;;                          ("nongnu" . "https://mirrors.tuna.tsinghua.edu.cn/elpa/nongnu/")
+;;                          ("melpa"  . "https://mirrors.tuna.tsinghua.edu.cn/elpa/melpa/")))
 
 ;; language tool
 (setq langtool-java-classpath
       "/usr/share/languagetool:/usr/share/java/languagetool/*")
 (require 'langtool)
 
+;; latex pdf viewer
+(setq +latex-viewers '(zathura))
+;; default latex compiler
+(setq TeX-engine 'xetex)
 
 ;; org-configuration
 (font-lock-add-keywords 'org-mode
@@ -579,10 +583,6 @@
         ("r" "Research" plain "%?"
          :target (file+head "research/${slug}.org" "#+title: ${title}\n#+startup: overview\n#+ROAM_KEY: ${ref}\n#+filetags: :Research %^{Tags}:\n")
          :unnarrowed t)))
-;; webkit
-(require 'webkit)
-(require 'webkit-ace)
-(require 'webkit-dark)
 
 ;; latex
 (setq +latex-viewers '(zathura))
@@ -598,6 +598,10 @@
 ;; golden-ratio
 (require' golden-ratio)
 ;; (golden-ratio-mode 1)
+
+;; ghostel tramp integration
+;; (setq ghostel-tramp-shell-integration t)
+(setq ghostel-tramp-shell-integration '(bash zsh))
 
 ;; Whenever you reconfigure a package, make sure to wrap your config in an
 ;; `after!' block, otherwise Doom's defaults may override your settings. E.g.
